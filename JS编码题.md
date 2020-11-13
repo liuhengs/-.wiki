@@ -1,4 +1,4 @@
-## 8、读程序写出输出结果。
+## 1、读程序写出输出结果。
 ```
 const promise = new Promise((resolve, reject) => {
   console.log(1)
@@ -22,4 +22,20 @@ console.log(4)
 * promise构造函数是同步执行的，then方法是异步执行的。
 * Promise new的时候会立即执行里面的代码：then是微任务，会在本次任务执行完的时候执行；setTimeout是宏任务，会在下次任务执行的时候执行
 
-## 9.
+## 9.this 指向的阅读题
+```
+var a = {
+    name: 'A',
+    fn: function () {
+        console.log(this.name)
+    }
+}
+a.fn()  // this === a
+a.fn.call({name: 'B'})  // this === {name: 'B'}
+var fn1 = a.fn
+fn1()  // this === window
+//输出如下
+A
+B
+  //这个是空字符串
+```
