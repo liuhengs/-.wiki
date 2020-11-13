@@ -38,7 +38,13 @@
 > * align-self 属性允许单个项目有与其他项目不一样的对齐方式，可覆盖align-items属性。默认值为auto，表示继承父元素的align-items属性，如果没有父元素，则等同于stretch。
 
 4、清除浮动的方式有哪些
-* 要点1:  css  clear属性 
+* 要点1: 浮动元素下面追加clear:both的元素  
+  一般做法：  
+ `.clearfix:after {
+    content: '';
+    display: table;
+    clear: both;
+}`
 * 要点2：通过形成BFC（Block fomatting context）来清除浮动 
 > * 根元素或其它包含它的元素  
 > * **浮动元素 (元素的 float 不是 none)** 
