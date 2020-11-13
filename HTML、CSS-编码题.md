@@ -1,15 +1,15 @@
  ## 1. 水平垂直居中
 * 水平居中
+
 * 垂直居中  
-          `<style>
-           
-            .mid {  
-                width: 100px;  
-                height: 100px;  
-                background-color: #000;  
-            }  
-            .mid1 {  
-                position: absolute;  
+`
+            .mid {    
+                width: 100px;    
+                height: 100px;    
+                background-color: #000;    
+            }    
+            .mid1 {    
+                position: absolute;    
                 left: 0;  
                 right: 0;  
                 top: 0;  
@@ -41,14 +41,7 @@
             .mid6 {  
                 display: table-cell;  
             }  
-        </style>`  
-`       <div class="demo1">  
-            <div class="mid mid1"></div>  
-        </div>  
-         <!-- mid1-mid5 用上边这个结构 -->
-   
-        <div class="demo2">  
-            <div class="mid6">ddd</div>  
-        </div>  
 `
+     
+      
   
