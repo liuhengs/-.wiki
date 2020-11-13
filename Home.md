@@ -65,8 +65,9 @@
 * ### relative 相对定位
 > * relative 会导致自身位置的相对变化，而不会影响其他元素的位置、大小。
 > * 会产生新的上下文
-*fixed 固定定位
+* ###fixed 固定定位
 > * 其实 fixed 和 absolute 是一样的，唯一的区别在于：absolute 元素是根据最近的定位上下文确定位置，而 fixed 根据 window （或者 iframe）确定位置。
+* ### inherit 继承父级的position
 
 
 
