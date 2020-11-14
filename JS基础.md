@@ -16,6 +16,14 @@ Null、
 Undefined、
 Symbol（ES6 新定义）
 * 引用类型 Object、Array、RegExp、Date、Function
+* 备注：如果说七种数据类型也可以 Boolean
+Null
+Undefined
+Number
+String
+Symbol (ECMAScript 6 新定义)
+Object
+因为引用类型本质都是Object
 
 ## 4.es6的新特性都有哪些
 * 变量声明：let 、const
