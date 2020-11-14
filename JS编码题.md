@@ -76,3 +76,27 @@ new ((new Foo()).getName)();
 * new Foo.getName();         new (Foo.getName)()输出2  
 * new Foo().getName();      (new Foo()).getName();new Foo()执行后返回的实例上没有getName属性,去原型上找输出3  
 * new new Foo().getName();   new ((new Foo()).getName)();先初始化Foo的实例化对象，然后将其原型上的getName函数作为构造函数再次new，故最终结果为3  
+
+## 4.手写防抖
+var box = document.querySelector('.box');
+var testDebounce = debounce(move,1000);
+box.onmousemove = testDebounce;
+
+function move(ev){
+  this.innerHTML = ev.clientX;
+}
+
+function debounce(fn,wait){
+  let timmer = null;
+  return function(){
+    var args = arguments;
+    var now = !timmer;
+    timmer && clearTimeout(timmer);
+    timmer = setTimeout(()=>{
+      timmer = null;
+    },wait);
+    if(now){
+      fn.apply(this,args);
+    }
+  }
+}
