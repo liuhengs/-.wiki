@@ -69,10 +69,10 @@ new ((new Foo()).getName)();
 3
 ```
 解释：
-* Foo.getName();             弹出2  
-* getName();                 因为function getName(){alert(5)}声明在最上面，执行时结果被覆盖掉所以弹出4  
-* Foo().getName();           Foo()返回的是window,Foo()执行的时候要找getName变量，找到外面的变量getName，被重新赋值为内部的function(){alert(1)}所以弹出1  
-* getName();                 getName被上一步赋值为1,所以此处弹出1  
-* new Foo.getName();         new (Foo.getName)()弹出2  
+* Foo.getName();             输出2 ，
+* getName();                 因为function getName(){alert(5)}声明在最上面，执行时结果被覆盖掉所以输出4  
+* Foo().getName();           Foo()返回的是window,Foo()执行的时候要找getName变量，找到外面的变量getName，被重新赋值为内部的function(){console.log(1)}所以弹出1  
+* getName();                 getName被上一步赋值为1,所以此处输出1  
+* new Foo.getName();         new (Foo.getName)()输出2  
 * new Foo().getName();      (new Foo()).getName();new Foo()执行后返回的实例上没有getName属性,去原型上找输出3  
 * new new Foo().getName();   new ((new Foo()).getName)();先初始化Foo的实例化对象，然后将其原型上的getName函数作为构造函数再次new，故最终结果为3  
