@@ -22,8 +22,8 @@ Undefined
 Number
 String
 Symbol (ECMAScript 6 新定义)
-Object
-因为引用类型本质都是Object
+Object。
+  因为引用类型本质都是Object。
 
 ## 4.es6的新特性都有哪些
 * 变量声明：let 、const
