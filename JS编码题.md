@@ -77,7 +77,8 @@ new ((new Foo()).getName)();
 * new Foo().getName();      (new Foo()).getName();new Foo()执行后返回的实例上没有getName属性,去原型上找输出3  
 * new new Foo().getName();   new ((new Foo()).getName)();先初始化Foo的实例化对象，然后将其原型上的getName函数作为构造函数再次new，故最终结果为3  
 
-## 4.手写防抖
+## 4.什么是防抖,尝试写一个防抖
+防抖:指触发事件后在 n 秒内函数只能执行一次，如果在 n 秒内又触发了事件， 则会重新计算函数执行时间。
 ```
 var box = document.querySelector('.box');
 var testDebounce = debounce(move,1000);
