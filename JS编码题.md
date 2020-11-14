@@ -78,6 +78,7 @@ new ((new Foo()).getName)();
 * new new Foo().getName();   new ((new Foo()).getName)();先初始化Foo的实例化对象，然后将其原型上的getName函数作为构造函数再次new，故最终结果为3  
 
 ## 4.手写防抖
+```
 var box = document.querySelector('.box');
 var testDebounce = debounce(move,1000);
 box.onmousemove = testDebounce;
@@ -100,3 +101,4 @@ function debounce(fn,wait){
     }
   }
 }
+```
