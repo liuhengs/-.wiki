@@ -64,6 +64,23 @@ Object。
 函数柯里化指的是将能够接收多个参数的函数转化为接收单一参数的函数，并且返回接收余下参数且返回结果的新函数的技术。
 函数柯里化的主要作用和特点就是参数复用、提前返回和延迟执行。
 在一个函数中，首先填充几个参数，然后再返回一个新的函数的技术，称为函数的柯里化。通常可用于在不侵入函数的前提下，为函数 预置通用参数，供多次重复调用。
+```
+// 柯里化之前
+function add(x, y) {
+  return x + y;
+}
+
+add(1, 2) // 3
+
+// 柯里化之后
+function addX(y) {
+  return function (x) {
+    return x + y;
+  };
+}
+
+addX(2)(1) // 3
+```
 
 ## 8. cookie sessionStorage localStorage 的作用和异同
 * cookie数据始终在同源的http请求中携带，即cookie在浏览器和服务器间来回传递。 而sessionStorage和localStorage不会自动把数据发给服务器，仅在本地保存。 
