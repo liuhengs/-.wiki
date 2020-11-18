@@ -17,7 +17,7 @@
 ## 3.flex布局了解多少（初级+）
 * ### 要点1：弹性布局、自适应 
 如果不继续答，启发问，说一下他的一些属性
-* ### 要点2 容器属性
+* ###  要点2 容器属性
 > * flex-direction  （决定主轴的方向）
 > * 值：row | row-reverse | column | column-reverse
 > * flex-wrap   (如何换行) 
@@ -29,7 +29,7 @@
 > * 值：flex-start | flex-end | center | baseline | stretch
 > * align-content 定义了多根轴线的对齐方式。如果项目只有一根轴线，该属性不起作用 （交叉轴的对齐方式）
 > * 值：flex-start | flex-end | center | space-between | space-around | stretch;
-* 要点3:项目属性（容器内元素） （4分）
+* ### 要点3:项目属性（容器内元素） 
 > * order 属性定义项目的排列顺序。数值越小，排列越靠前，默认为0。
 > * flex-grow 属性定义项目的放大比例，默认为0，即如果存在剩余空间，也不放大。
 > * flex-shrink属性定义了项目的缩小比例，默认为1，即如果空间不足，该项目将缩小。为0时不缩小
@@ -38,14 +38,14 @@
 > * align-self 属性允许单个项目有与其他项目不一样的对齐方式，可覆盖align-items属性。默认值为auto，表示继承父元素的align-items属性，如果没有父元素，则等同于stretch。
 
 ## 4、清除浮动的方式有哪些
-*###  要点1: 浮动元素下面追加clear:both的元素（初级）
+* ###  要点1: 浮动元素下面追加clear:both的元素（初级）
   一般做法：  
  `.clearfix:after {
     content: '';
     display: table;
     clear: both;
 }`
-*### 要点2：通过形成BFC（Block fomatting context）来清除浮动（初级+）
+* ### 要点2：通过形成BFC（Block fomatting context）来清除浮动（初级+）
 > * 根元素或其它包含它的元素  
 > * **浮动元素 (元素的 float 不是 none)** 
 > * **绝对定位元素 (元素具有 position 为 absolute 或 fixed)** 
@@ -65,7 +65,7 @@
 * ### relative 相对定位
 > * relative 会导致自身位置的相对变化，而不会影响其他元素的位置、大小。
 > * 会产生新的上下文
-* ###fixed 固定定位
+* ### fixed 固定定位
 > * 其实 fixed 和 absolute 是一样的，唯一的区别在于：absolute 元素是根据最近的定位上下文确定位置，而 fixed 根据 window （或者 iframe）确定位置。
 * ### inherit 继承父级的position
 
